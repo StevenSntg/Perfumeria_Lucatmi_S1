@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_button.xml - Background para botones -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Se personalizará después con colores y esquinas redondeadas -->
+</shape>
